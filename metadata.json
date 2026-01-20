@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Práctica: Manejo de Pruebas Unitarias",
+  "description": "Una plataforma interactiva para guiar a los estudiantes de la ESPE en la realización de la práctica de laboratorio sobre TDD y pruebas unitarias en Angular utilizando Jasmine y Karma.",
+  "requestFramePermissions": []
+}
